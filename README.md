@@ -1,5 +1,11 @@
 # BassPlayerSharp - 原音 HQ 播放器
 
+> ⚠️ **废弃声明 (Deprecated)**
+>
+> 本音频引擎 (`BassPlayerSharp`) 自 **原音 HQ 播放器 v1.2.0.0** 起已被废弃，不再随新版本分发与维护。
+> 欢迎参考本项目的实现思路，但请勿在新产品或新项目中继续使用本引擎。
+> 历史归档版本与说明将保留于此仓库，不再接受新功能开发。
+
 BassPlayerSharp 是一款采用 **C# 开发**的开源音频播放程序，用于原音 HQ 播放器的音频播放，基于 `un4seen bass` 音频处理库构建，主打高性能播放、多输出模式支持与进程间通信能力，为用户提供稳定、低延迟的音频播放体验。
 
 [点击此处访问产品介绍页]([Original HQ Sound Player](https://johnwikix.github.io/original-sound-player-page))
